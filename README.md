@@ -23,7 +23,7 @@ Write-ups of machines and challenges I solve on security training platforms. Eac
 
 - Only retired machines and challenges are published, in line with HackTheBox's rules.
 - Flags and credentials are never included.
-- Everything here was done in lab environments I am authorized to test.
+- Everything here was done in my own Linux virtual machine.
 
 ## About me
 
