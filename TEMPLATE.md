@@ -20,7 +20,7 @@
 
 ## What I Learned
 
-<!-- Bullet-point takeaways: what the box taught you, in your own words. -->
+<!-- Bullet-point takeaways: what the box taught me. -->
 
 ## Summary of the Full Chain
 
