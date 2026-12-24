@@ -1,7 +1,5 @@
 # Doubletake | Machine | Easy | Linux
 
-> **Platform:** HackTheBox | **Status:** Retired | **Tools:** nmap, ssh
-
 ## Introduction
 
 Doubletake is a reminder that even a service as battle-tested as OpenSSH can carry a logic bug in how it handles edge cases, here, how it validates very long passwords against accounts that have password login disabled. The box also shows how leftover browser data on a compromised account can hand over credentials for another user.
