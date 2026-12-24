@@ -8,6 +8,7 @@ Write-ups of machines and challenges I solve on security training platforms. Eac
 
 | Machine | OS | Difficulty | Key technique |
 |---|---|---|---|
+| [Doubletake](./HackTheBox/Machines/Doubletake) | Linux | Easy | SSH auth bypass on password-disabled accounts (CVE-2026-123158 / SSHole), Firefox `logins.json` credential recovery |
 | [Vaccine](./HackTheBox/Machines/Vaccine) | Linux | Very Easy | SQL injection, `sqlmap --os-shell` for RCE, then GTFOBins sudo `vi` privilege escalation |
 | [Redeemer](./HackTheBox/Machines/Redeemer) | Linux | Very Easy | Unauthenticated Redis access |
 | [Fawn](./HackTheBox/Machines/Fawn) | Linux | Very Easy | Anonymous FTP login |
